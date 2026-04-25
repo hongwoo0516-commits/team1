@@ -81,3 +81,81 @@ footer {
   color: #999;
   font-size: 14px;
 }
+
+.grid-container {
+  display: grid;
+  max-width: 900px; /* 박스가 너무 커지지 않게 제한 */
+  margin: 0 auto; /* 화면 가운데 정렬 */
+  gap: 10px; /* 각 요소 사이 간격 */
+  grid-template-areas:
+    'head'
+    'nav'
+    'header'
+    'main';
+}
+
+@media (min-width: 600px) {
+  .header {
+    grid-area: 1 / span 6;
+  }
+  .menu {
+    grid-area: 2 / span 1;
+  }
+  .content {
+    grid-area: 2 / span 4;
+  }
+  .facts {
+    grid-area: 3 / span 6;
+  }
+  .footer {
+    grid-area: 4 / span 6;
+  }
+}
+
+@media (min-width: 768px) {
+  .header {
+    grid-area: 1 / span 6;
+  }
+  .menu {
+    grid-area: 2 / span 1;
+  }
+  .content {
+    grid-area: 2 / span 4;
+  }
+  .facts {
+    grid-area: 2 / span 1;
+  }
+  .footer {
+    grid-area: 3 / span 6;
+  }
+}
+
+fieldset {
+  border: 1px solid #4a7c59;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+legend {
+  color: #4a7c59;
+  font-weight: bold;
+  padding: 0 5px;
+}
+.form-row {
+  margin-bottom: 10px;
+}
+input,
+select,
+textarea {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+.js-btn {
+  margin: 5px 5px 0 0;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML 실습 결과물</title>
+    <link rel="stylesheet" href="test.css" />
+    <style>
+      /* 포트폴리오 카드 안에 표가 예쁘게 들어가도록 최소한의 테이블 스타일만 추가 */
+      .custom-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        font-size: 14px;
+      }
+      .custom-table th,
+      .custom-table td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: center;
+      }
+      .custom-table th {
+        background-color: #fdfbf7;
+        color: #4a7c59;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="grid-container">
+        <div class="head">
+          <h1>HTML 실습 결과물</h1>
+          <p>시간표 및 연락처 등 기본 HTML 태그 활용 실습입니다.</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid-container">
+      <div class="nav">
+        <nav>
+          <a href="test.html">자기소개</a>
+          <a href="test1.html">개발 환경</a>
+          <a href="test2.html">학습 내용</a>
+          <a href="test3.html">활동 채널</a>
+          <a href="test4.html" class="active">HTML 실습</a>
+          <a href="test5.html">폼 & JS 실습</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <section class="card" style="margin-bottom: 20px">
+        <h2>연락처 및 인적사항</h2>
+        <ul style="list-style-type: circle; margin-left: 20px">
+          <li>이름: 홍영우</li>
+          <li>전화번호: 010-0000-0000</li>
+          <li>이메일: test@test</li>
+        </ul>
+        <br />
+        <audio src="audio/music%20sample.mp3" controls loop></audio>
+      </section>
+
+      <section class="card">
+        <h2>2학년 1학기 강의 시간표</h2>
+        <table class="custom-table">
+          <thead>
+            <tr>
+              <th>시간/요일</th>
+              <th>월</th>
+              <th>화</th>
+              <th>수</th>
+              <th>목</th>
+              <th>금</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1교시</td>
+              <td rowspan="2">English for Citizens</td>
+              <td rowspan="2">웹프로그래밍</td>
+              <td rowspan="2">서버구축</td>
+              <td rowspan="4">네트워크 보안</td>
+              <td rowspan="9">공강</td>
+            </tr>
+            <tr>
+              <td>2교시</td>
+            </tr>
+            <tr>
+              <td>3교시</td>
+              <td rowspan="2">공강</td>
+              <td rowspan="2">보안자료구조</td>
+              <td rowspan="2">객체지향프로그래밍</td>
+            </tr>
+            <tr>
+              <td>4교시</td>
+            </tr>
+            <tr>
+              <td>5교시</td>
+              <td colspan="4" style="background-color: #eee">점심 시간</td>
+            </tr>
+            <tr>
+              <td>6교시</td>
+              <td rowspan="2">웹 프로그래밍</td>
+              <td rowspan="2">서버구축</td>
+              <td rowspan="2">보안자료구조</td>
+              <td rowspan="2">객체지향프로그래밍</td>
+            </tr>
+            <tr>
+              <td>7교시</td>
+            </tr>
+            <tr>
+              <td>8교시</td>
+              <td rowspan="2" colspan="4">자율 학습 및 프로젝트</td>
+            </tr>
+            <tr>
+              <td>9교시</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </body>
+</html>

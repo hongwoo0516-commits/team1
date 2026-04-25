@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>폼 & JS 실습 결과물</title>
+    <link rel="stylesheet" href="test.css" />
+    <script>
+      function changeColor(color) {
+        document.getElementById('js-target-card').style.backgroundColor = color
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="grid-container">
+        <div class="head">
+          <h1>폼 & JS 실습 결과물</h1>
+          <p>사용자 입력 양식과 동적 스크립트 제어 실습입니다.</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid-container">
+      <div class="nav">
+        <nav>
+          <a href="test.html">자기소개</a>
+          <a href="test1.html">개발 환경</a>
+          <a href="test2.html">학습 내용</a>
+          <a href="test3.html">활동 채널</a>
+          <a href="test4.html">HTML 실습</a>
+          <a href="test5.html" class="active">폼 & JS 실습</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <section
+        class="card"
+        id="js-target-card"
+        style="margin-bottom: 20px; transition: background-color 0.3s"
+      >
+        <h2>자바스크립트 동적 제어</h2>
+        <p>버튼을 클릭하여 이 영역의 배경색을 변경해 보세요.</p>
+        <button
+          class="js-btn"
+          style="background-color: pink"
+          onclick="changeColor('pink')"
+        >
+          Pink
+        </button>
+        <button
+          class="js-btn"
+          style="background-color: lightblue"
+          onclick="changeColor('lightblue')"
+        >
+          Lightblue
+        </button>
+        <button
+          class="js-btn"
+          style="background-color: yellow"
+          onclick="changeColor('yellow')"
+        >
+          Yellow
+        </button>
+        <button
+          class="js-btn"
+          style="background-color: #eee; color: #333"
+          onclick="changeColor('white')"
+        >
+          Reset
+        </button>
+      </section>
+
+      <section class="card">
+        <h2>입력 폼 (Form) 양식 실습</h2>
+
+        <form action="">
+          <fieldset>
+            <legend>기본 로그인 폼</legend>
+            <div class="form-row">
+              <label for="user-id">아이디(6자이상): </label>
+              <input
+                type="text"
+                id="user-id"
+                size="15"
+                value="kdhong"
+                maxlength="10"
+              />
+            </div>
+            <div class="form-row">
+              <label for="user-pw">비밀번호: </label>
+              <input type="password" id="user-pw" size="15" maxlength="10" />
+            </div>
+            <input
+              type="submit"
+              class="btn"
+              value="로그인"
+              style="border: none; cursor: pointer"
+            />
+          </fieldset>
+
+          <fieldset>
+            <legend>선택 및 체크박스 양식</legend>
+            <div class="form-row">
+              <strong>관심 언어:</strong><br />
+              <input
+                type="radio"
+                id="html"
+                name="fav_language"
+                value="HTML"
+                checked
+              />
+              <label for="html">HTML</label>
+              <input type="radio" id="css" name="fav_language" value="CSS" />
+              <label for="css">CSS</label>
+              <input
+                type="radio"
+                id="javascript"
+                name="fav_language"
+                value="JavaScript"
+              />
+              <label for="javascript">JavaScript</label>
+            </div>
+            <div class="form-row">
+              <strong>보유 자산:</strong><br />
+              <input
+                type="checkbox"
+                id="vehicle1"
+                name="vehicle1"
+                value="Bike"
+                checked
+              />
+              <label for="vehicle1">Bike</label>
+              <input
+                type="checkbox"
+                id="vehicle2"
+                name="vehicle2"
+                value="Car"
+                checked
+              />
+              <label for="vehicle2">Car</label>
+            </div>
+            <div class="form-row">
+              <label for="cars"><strong>선호하는 브랜드:</strong> </label>
+              <select id="cars" name="cars">
+                <option value="volvo">Volvo</option>
+                <option value="audi">Audi</option>
+              </select>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+    </div>
+  </body>
+</html>
